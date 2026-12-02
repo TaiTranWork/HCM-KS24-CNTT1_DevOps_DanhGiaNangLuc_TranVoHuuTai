@@ -1,0 +1,9 @@
+.gradle
+build
+gradle
+gradlew
+gradlew.bat
+Dockerfile
+.dockerignore
+*.iml
+.idea
