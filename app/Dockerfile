@@ -6,6 +6,8 @@ COPY src ./src
 RUN gradle bootJar --no-daemon -x test
 
 FROM eclipse-temurin:17-jre-alpine
+ARG APP_VERSION=dev
+ENV APP_VERSION=${APP_VERSION}
 RUN addgroup -S shop && adduser -S -G shop shop
 WORKDIR /app
 COPY --from=build --chown=shop:shop /workspace/build/libs/shoplite.jar app.jar
