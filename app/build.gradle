@@ -30,7 +30,6 @@ dependencies {
 
 tasks.named('test') {
     useJUnitPlatform()
-    onlyIf { System.getenv('CHAY_TEST') != null }   // tạm bỏ qua test
 }
 
 // Tệp jar chạy được: build/libs/shoplite.jar
